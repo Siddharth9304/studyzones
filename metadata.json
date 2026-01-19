@@ -1,0 +1,7 @@
+{
+  "name": "StudyZones - Library Management SaaS",
+  "description": "The ultimate management platform for modern study libraries. Manage seats, attendance, and revenue with ease.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudyZones | Library OS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --primary: #FF4F00; /* International Orange */
+        --zinc-950: #09090b;
+        --zinc-900: #18181b;
+        --zinc-100: #f4f4f5;
+        --zinc-50: #fafafa;
+      }
+
+      body {
+        background-color: var(--zinc-50);
+        color: var(--zinc-950);
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        scroll-behavior: smooth;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .tech-grid {
+        background-image: 
+          linear-gradient(to right, rgba(0,0,0,0.03) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(0,0,0,0.03) 1px, transparent 1px);
+        background-size: 40px 40px;
+      }
+
+      .bevel-card {
+        background: #ffffff;
+        border: 1px solid rgba(0,0,0,0.08);
+        box-shadow: 
+          0 1px 2px rgba(0,0,0,0.05),
+          0 4px 12px rgba(0,0,0,0.02);
+      }
+
+      .btn-tactile {
+        background: var(--zinc-900);
+        color: white;
+        box-shadow: 
+          inset 0 1px 0 rgba(255,255,255,0.1),
+          0 4px 6px -1px rgba(0,0,0,0.1);
+        transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .btn-tactile:hover {
+        background: #000;
+        transform: translateY(-1px);
+        box-shadow: 
+          inset 0 1px 0 rgba(255,255,255,0.1),
+          0 10px 15px -3px rgba(0,0,0,0.1);
+      }
+
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      .accent-glow {
+        filter: drop-shadow(0 0 15px rgba(255, 79, 0, 0.3));
+      }
+
+      @keyframes pulse-dot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.5; transform: scale(0.9); }
+      }
+
+      .animate-pulse-dot {
+        animation: pulse-dot 2s infinite ease-in-out;
+      }
+
+      ::-webkit-scrollbar { width: 5px; }
+      ::-webkit-scrollbar-thumb {
+        background: #d4d4d8;
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover { background: var(--primary); }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#FF4F00',
+              zinc: {
+                950: '#09090b',
+                900: '#18181b',
+                800: '#27272a',
+                100: '#f4f4f5',
+                50: '#fafafa',
+              }
+            },
+            borderRadius: {
+              '2xl': '1rem',
+              '3xl': '1.5rem',
+              '4xl': '2rem',
+            }
+          }
+        }
+      }
+    </script>
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react@^19.2.3",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "lucide-react": "https://esm.sh/lucide-react@^0.475.0",
+        "react-router-dom": "https://esm.sh/react-router-dom@^7.1.5",
+        "axios": "https://esm.sh/axios@^1.7.9"
+      }
+    }
+    </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body class="tech-grid">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
